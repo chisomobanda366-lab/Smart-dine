@@ -1,0 +1,58 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #c0392b; /* Italian red */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+#hero {
+    text-align: center;
+    padding: 2rem;
+    background-image: url('italian_background.jpg'); /* Add an Italian-themed image */
+    background-size: cover;
+    color: white;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem;
+    border: 1px solid #ccc;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #c0392b; /* Italian red */
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #c0392b; /* Italian red */
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

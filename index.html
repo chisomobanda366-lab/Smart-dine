@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trattoria Bella Notte</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Trattoria Bella Notte</h1>
+        <nav>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Welcome to Our Italian Trattoria</h2>
+            <p>Experience the authentic taste of Italy in every bite.</p>
+            <button onclick="document.getElementById('qrCode').scrollIntoView();">View Menu</button>
+        </section>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <div id="qrCode">
+                <img src="qr_code.png" alt="Scan to view menu">
+                <p>Scan the QR code to view our delicious Italian menu!</p>
+            </div>
+        </section>
+
+        <section id="payment">
+            <h2>Payment Options</h2>
+            <p>We accept: Credit Cards, PayPal, Mobile Wallets.</p>
+            <p>Instructions: After viewing the menu, proceed to payment options.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>At Trattoria Bella Notte, we bring you the warmth of Italy with every dish, using fresh, locally sourced ingredients.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Phone: (123) 456-7890</p>
+            <p>Email: info@bellanotte.com</p>
+            <p>Address: 123 Italian St, Roma, Italy</p>
+        </section>
+
+        <section id="reservations">
+            <h2>Make a Reservation</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                <label for="date">Date:</label>
+                <input type="date" id="date" required>
+                <label for="time">Time:</label>
+                <input type="time" id="time" required>
+                <button type="submit">Reserve</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Trattoria Bella Notte. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
